@@ -146,9 +146,9 @@ class ContactPage extends StatelessWidget {
                           const Icon(
                             Icons.forum,
                             color: Colors.white,
-                            size: 48,
+                            size: 32,
                           ),
-                          const SizedBox(height: 16),
+                          const SizedBox(height: 12),
                           Text(
                             controller.title,
                             style: const TextStyle(
@@ -157,7 +157,7 @@ class ContactPage extends StatelessWidget {
                               color: Colors.white,
                             ),
                           ),
-                          const SizedBox(height: 8),
+                          const SizedBox(height: 6),
                           Padding(
                             padding: const EdgeInsets.symmetric(horizontal: 24),
                             child: Text(
